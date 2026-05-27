@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-primary: #3B82F6;
+  --brand-primary-foreground: #F0F6FF;
+  --brand-background: #08101C;
+  --brand-foreground: #DDEAF8;
+  --brand-accent: #F97316;
+  --brand-muted: #0E1828;
+  --brand-border: #1E2A40;
+}
+
+html, body, #root { height: 100%; }
+body { font-family: theme('fontFamily.sans'); }
+h1, h2, h3, h4, h5 { font-family: theme('fontFamily.heading'); letter-spacing: -0.01em; }
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-medium transition;
+}
+.btn-primary {
+  background: var(--brand-primary);
+  color: var(--brand-primary-foreground);
+}
+.btn-primary:hover { filter: brightness(1.08); }
+.btn-ghost {
+  border: 1px solid var(--brand-border);
+  color: var(--brand-foreground);
+}
+.btn-ghost:hover { background: var(--brand-muted); }
+
+.card {
+  background: var(--brand-muted);
+  border: 1px solid var(--brand-border);
+  border-radius: 18px;
+}
+
+.label-eyebrow {
+  color: var(--brand-accent);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 600;
+}
